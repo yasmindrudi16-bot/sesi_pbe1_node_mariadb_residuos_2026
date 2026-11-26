@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="zvwhB9B60HlT_1XGnWY2">
+    <mxGraphModel dx="1782" dy="935" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1bee7;strokeColor=#8e5aa9;fontColor=#3d2948;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=13;" value="&lt;b&gt;Usuario&lt;/b&gt;&lt;hr&gt;- id: int&lt;br&gt;- nome: varchar&lt;br&gt;- email: varchar&lt;br&gt;- senha: varchar&lt;hr&gt;+ cadastrar()&lt;br&gt;+ listar()&lt;br&gt;+ buscar()&lt;br&gt;+ alterar()&lt;br&gt;+ excluir()&lt;br&gt;+ login()" vertex="1">
+          <mxGeometry height="300" width="260" x="240" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1bee7;strokeColor=#8e5aa9;fontColor=#3d2948;align=left;verticalAlign=top;spacingTop=10;spacingLeft=10;fontSize=13;" value="&lt;b&gt;Ocorrencia&lt;/b&gt;&lt;hr&gt;- id: int&lt;br&gt;- usuarioId: int&lt;br&gt;- local: varchar&lt;br&gt;- tipoResiduo: varchar&lt;br&gt;- nivelRisco: enum&lt;br&gt;- data: date&lt;br&gt;- status: enum&lt;hr&gt;+ cadastrar()&lt;br&gt;+ listar()&lt;br&gt;+ buscar()&lt;br&gt;+ alterar()&lt;br&gt;+ excluir()&lt;br&gt;+ resumo()" vertex="1">
+          <mxGeometry height="340" width="260" x="240" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-4" edge="1" parent="1" source="B_VU2rlpj5ZT8y9J5n6u-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8e5aa9;fontColor=#3d2948;endArrow=classic;endFill=1;" target="B_VU2rlpj5ZT8y9J5n6u-3" value="registra">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#3d2948;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="30" width="50" x="365" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#3d2948;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="N" vertex="1">
+          <mxGeometry height="30" width="50" x="365" y="1035" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#55356b;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;" value="Diagrama de Classes" vertex="1">
+          <mxGeometry height="40" width="400" x="240" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-18" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#55356b;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;" value="Diagrama de Classes" vertex="1">
+          <mxGeometry height="40" width="400" x="240" y="2350" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#EADCF0,#101039);strokeColor=#8e6a9f;strokeWidth=1.5;fontColor=#3d2948;align=left;verticalAlign=top;spacingTop=12;spacingLeft=14;fontSize=13;shadow=1;" value="&lt;b&gt;Usuario&lt;/b&gt;&lt;hr&gt;- id: int&lt;br&gt;- nome: varchar&lt;br&gt;- email: varchar&lt;br&gt;- senha: varchar&lt;hr&gt;+ cadastrar()&lt;br&gt;+ listar()&lt;br&gt;+ buscar()&lt;br&gt;+ alterar()&lt;br&gt;+ excluir()&lt;br&gt;+ login()" vertex="1">
+          <mxGeometry height="310" width="280" x="240" y="2430" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#EADCF0,#0E0C39);strokeColor=#8e6a9f;strokeWidth=1.5;fontColor=#3d2948;align=left;verticalAlign=top;spacingTop=12;spacingLeft=14;fontSize=13;shadow=1;" value="&lt;b&gt;Ocorrencia&lt;/b&gt;&lt;hr&gt;- id: int&lt;br&gt;- usuarioId: int&lt;br&gt;- local: varchar&lt;br&gt;- tipoResiduo: varchar&lt;br&gt;- nivelRisco: enum&lt;br&gt;- data: date&lt;br&gt;- status: enum&lt;hr&gt;+ cadastrar()&lt;br&gt;+ listar()&lt;br&gt;+ buscar()&lt;br&gt;+ alterar()&lt;br&gt;+ excluir()&lt;br&gt;+ resumo()" vertex="1">
+          <mxGeometry height="350" width="280" x="240" y="2880" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-21" edge="1" parent="1" source="B_VU2rlpj5ZT8y9J5n6u-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#79558b;strokeWidth=1.5;fontColor=#55356b;fontStyle=2;endArrow=classic;endFill=1;" target="B_VU2rlpj5ZT8y9J5n6u-20" value="registra">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-22" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#55356b;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="30" width="50" x="370" y="2755" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-23" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#55356b;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;" value="N" vertex="1">
+          <mxGeometry height="30" width="50" x="370" y="2825" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-24" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#55356b;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;" value="Diagrama de Classes" vertex="1">
+          <mxGeometry height="40" width="400" x="690" y="2020" as="geometry" />
+        </mxCell>
+        <mxCell id="B_VU2rlpj5ZT8y9J5n6u-30" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#55356b;fontStyle=1;fontSize=20;align=center;verticalAlign=middle;" value="Diagrama de Classes" vertex="1">
+          <mxGeometry height="40" width="400" x="690" y="2020" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
